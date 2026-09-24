@@ -1,3 +1,7 @@
 # Borg_Benjamin
 Benjamin's coursework for BIOL4110
 # Class 4
+
+
+Here is a link to my first [homework] (https://github.com/BenjaminBorg/Borg_Benjamin/blob/main/Assignments/4110worksheet_a01.ipynb)
+
