@@ -8,3 +8,5 @@ Here is a link to my first [homework] (https://github.com/BenjaminBorg/Borg_Benj
 Here is a link to assignment 2 [homework] (https://github.com/BenjaminBorg/Borg_Benjamin/blob/main/Assignments/worksheet_a02.ipynb)
 
 Here is a link to assignment 3 [homework] (https://github.com/BenjaminBorg/Borg_Benjamin/blob/main/Assignments/worksheet_a03.ipynb)
+
+Here is a link to assignment 4 [homework] (https://github.com/BenjaminBorg/Borg_Benjamin/blob/main/Assignments/worksheet_a04.ipynb)
